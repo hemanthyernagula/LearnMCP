@@ -30,6 +30,7 @@ mcp = FastMCP(
 # Order matters. Python applies decorators from the bottom up:
 # first @requires wraps the function, then @mcp.tool() registers that wrapper.
 # If you swap them, the SDK registers the function WITHOUT the check.
+# check_every_tool_is_protected() below catches that mistake at startup.
 @mcp.tool()
 @requires("customer:read")
 def get_customer(customer_id: int) -> dict[str, Any]:
