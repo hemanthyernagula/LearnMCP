@@ -1,0 +1,12 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets: generated locally by make_tokens.py, never committed
+tokens.json
+.env
+
+# Local databases (created at runtime)
+*.db
